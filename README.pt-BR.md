@@ -6,9 +6,9 @@ Um player leve do Spotify feito em Rust, para Windows, Mac e Linux.
 
 <h3 align="center">Escolha o seu sistema operacional</h3>
 <p align="center">
-<a href="https://github.com/jorgi7/CRAFTIFY/releases/latest/download/CRAFTIFY.zip"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/os/windows-dark.svg"><img src="docs/os/windows-light.svg" width="200" alt="Baixar para Windows"></picture></a>
-<a href="#mac"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/os/mac-dark.svg"><img src="docs/os/mac-light.svg" width="200" alt="Instalar no Mac"></picture></a>
-<a href="#linux"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/os/linux-dark.svg"><img src="docs/os/linux-light.svg" width="200" alt="Instalar no Linux"></picture></a>
+<a href="https://github.com/jorgi7/CRAFTIFY/releases/latest/download/CRAFTIFY.zip"><img src="docs/os/windows.svg" width="200" alt="Baixar para Windows"></a>
+<a href="#mac"><img src="docs/os/mac.svg" width="200" alt="Instalar no Mac"></a>
+<a href="#linux"><img src="docs/os/linux.svg" width="200" alt="Instalar no Linux"></a>
 </p>
 
 Mac e Linux estão em beta. · [Read in English](README.md)
