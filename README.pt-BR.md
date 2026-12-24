@@ -103,6 +103,8 @@ Este vídeo mostra cada passo (50 segundos, com som):
 
 https://github.com/user-attachments/assets/04dd3761-0586-498c-90fe-41ff104f127d
 
+Se o vídeo não abrir aqui, como no aplicativo do GitHub, [baixe por este link](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/como-entrar.mp4).
+
 Nunca passe o seu **Client Secret** para ninguém. O CRAFTIFY não pede esse código, e a sua senha só é digitada na página do Spotify.
 
 ## Bom saber

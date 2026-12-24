@@ -103,6 +103,8 @@ This video shows every step (46 seconds, with sound):
 
 https://github.com/user-attachments/assets/9d99444d-8ae7-4f43-80f9-f18ca3734b6a
 
+If the video does not open here, as in the GitHub app, [download it](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/how-to-sign-in.mp4).
+
 Never share your **Client Secret**. CRAFTIFY does not ask for it, and your password is only typed on Spotify's page.
 
 ## Good to know
