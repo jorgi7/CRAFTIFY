@@ -51,7 +51,7 @@ It also has a game mode: when a full-screen game is in front, the animations sto
 ## Install
 
 1. Get `CRAFTIFY.zip` from the [latest release](https://github.com/jorgi7/CRAFTIFY/releases/latest).
-2. Take `Vitrola.exe` out of the zip and put it in a folder of yours.
+2. Take `Craftify.exe` out of the zip and put it in a folder of yours.
 3. Open it. Windows may warn about an unknown publisher, because the app has no paid signature. If you got it from this page, choose **More info** and then **Run anyway**.
 
 ## Signing in
@@ -62,14 +62,14 @@ It also has a game mode: when a full-screen game is in front, the animations sto
 
 This video shows every step (46 seconds, with sound):
 
-https://github.com/user-attachments/assets/0a5c7364-44c0-46ae-9c85-bb25984dd14d
+https://github.com/user-attachments/assets/57f5ff2b-f8a2-43d2-a2a6-bf63c8c1fc32
 
 Never share your **Client Secret**. CRAFTIFY does not ask for it, and your password is only typed on Spotify's page.
 
 ## Good to know
 
 - The source code is not published here, only the finished app.
-- The app is in Brazilian Portuguese, and its window still shows its first name, **Vitrola**.
+- The app is in Brazilian Portuguese.
 - The core is Rust with [Tauri](https://tauri.app). The interface is plain HTML, CSS and JavaScript.
 
 ## Notice

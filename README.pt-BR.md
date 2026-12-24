@@ -51,7 +51,7 @@ Também há um modo jogo: com um jogo em tela cheia na frente, as animações pa
 ## Como instalar
 
 1. Baixe o `CRAFTIFY.zip` da [versão mais recente](https://github.com/jorgi7/CRAFTIFY/releases/latest).
-2. Tire o `Vitrola.exe` do zip e coloque em uma pasta sua.
+2. Tire o `Craftify.exe` do zip e coloque em uma pasta sua.
 3. Abra. O Windows pode avisar que o editor é desconhecido, porque o programa não tem assinatura paga. Se você baixou desta página, clique em **Mais informações** e depois em **Executar assim mesmo**.
 
 ## Como entrar
@@ -62,14 +62,13 @@ Também há um modo jogo: com um jogo em tela cheia na frente, as animações pa
 
 Este vídeo mostra cada passo (50 segundos, com som):
 
-https://github.com/user-attachments/assets/a4a8037e-dac4-49ce-9094-e559c6bfb9b9
+https://github.com/user-attachments/assets/04dd3761-0586-498c-90fe-41ff104f127d
 
 Nunca passe o seu **Client Secret** para ninguém. O CRAFTIFY não pede esse código, e a sua senha só é digitada na página do Spotify.
 
 ## Bom saber
 
 - O código não está publicado aqui, só o programa pronto.
-- A janela do programa ainda mostra o primeiro nome dele, **Vitrola**.
 - O motor é em Rust, com [Tauri](https://tauri.app). A interface é HTML, CSS e JavaScript puros.
 
 ## Aviso
