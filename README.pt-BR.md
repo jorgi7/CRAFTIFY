@@ -1,10 +1,17 @@
 # CRAFTIFY
 
-Um player leve do Spotify para Windows, feito em Rust.
+Um player leve do Spotify feito em Rust, para Windows, Mac e Linux.
 
 > ⚠️ **Só funciona com Spotify Premium.** ⚠️
 
-**[Baixar para Windows](https://github.com/jorgi7/CRAFTIFY/releases/latest)** · [Read in English](README.md)
+<h3 align="center">Escolha o seu sistema operacional</h3>
+<p align="center">
+<a href="https://github.com/jorgi7/CRAFTIFY/releases/latest/download/CRAFTIFY.zip"><img src="docs/os/windows.svg" width="200" alt="Baixar para Windows"></a>
+<a href="#mac"><img src="docs/os/mac.svg" width="200" alt="Instalar no Mac"></a>
+<a href="#linux"><img src="docs/os/linux.svg" width="200" alt="Instalar no Linux"></a>
+</p>
+
+Mac e Linux estão em beta. · [Read in English](README.md)
 
 ![Tela inicial](docs/home.png)
 
@@ -44,15 +51,47 @@ Também há um modo jogo: com um jogo em tela cheia na frente, as animações pa
 
 ## O que você precisa
 
-- Windows 11 (a única versão testada até agora)
+- Windows 11, ou um Mac ou PC com Linux e o Google Chrome (beta)
 - Spotify **Premium**
 - Um Client ID gratuito do [painel de desenvolvedor do Spotify](https://developer.spotify.com/dashboard)
 
 ## Como instalar
 
+### Windows
+
 1. Baixe o `CRAFTIFY.zip` da [versão mais recente](https://github.com/jorgi7/CRAFTIFY/releases/latest).
 2. Tire o `Craftify.exe` do zip e coloque em uma pasta sua.
 3. Abra. O Windows pode avisar que o editor é desconhecido, porque o programa não tem assinatura paga. Se você baixou desta página, clique em **Mais informações** e depois em **Executar assim mesmo**.
+
+### Mac
+
+Beta. Precisa do macOS 11 ou mais novo e do [Google Chrome](https://www.google.com/chrome/). Abra o **Terminal** e cole:
+
+```sh
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-mac.tar.gz | tar xz -C /Applications && open /Applications/Craftify.app
+```
+
+Ele vai para a pasta Aplicativos. O programa não tem a assinatura paga da Apple, então uma cópia baixada pelo navegador pode ser bloqueada. O comando acima evita isso.
+
+### Linux
+
+Beta, para PCs Intel e AMD de 64 bits. Precisa do `curl` e do Google Chrome (no Arch é o `google-chrome`, no AUR). Cole no terminal:
+
+```sh
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-linux.tar.gz | tar xz -C /tmp && /tmp/craftify --install
+```
+
+Ele aparece no menu de programas. Não precisa de root.
+
+### O que muda no Mac e no Linux
+
+O Craftify abre em uma janela própria do Chrome, com perfil separado, porque o som protegido do Spotify não toca nas outras opções. Tem busca, playlists, letra, temas e o deck do Spotify. O equalizador, o modo desempenho, o mini player, os atalhos globais e a mixagem dos seus arquivos só existem no Windows por enquanto. Os números de memória acima são do Windows.
+
+## Atualizações
+
+Quando sai uma versão nova, o Craftify mostra um aviso com o que mudou. Clique em **Atualizar agora**: ele baixa a versão nova, confere a assinatura e abre de novo sozinho. A versão 0.1.0 ainda não tem isso, então baixe a 0.2.0 na mão uma vez.
+
+Para procurar atualizações, o Craftify consulta esta página do GitHub ao abrir e a cada 6 horas.
 
 ## Como entrar
 
