@@ -57,7 +57,7 @@ It also has a game mode: when a full-screen game is in front, the animations sto
 ## Signing in
 
 1. Open the dashboard above and create an app.
-2. On the CRAFTIFY sign-in screen, open **Usar meu próprio Client ID** and follow the steps. It shows the exact address to paste into your Spotify app.
+2. On the CRAFTIFY sign-in screen, open **Use my own Client ID** and follow the steps. It shows the exact address to paste into your Spotify app.
 3. Copy the **Client ID**, paste it into CRAFTIFY and sign in on Spotify's own page.
 
 This video shows every step (46 seconds, with sound):
@@ -69,7 +69,7 @@ Never share your **Client Secret**. CRAFTIFY does not ask for it, and your passw
 ## Good to know
 
 - The source code is not published here, only the finished app.
-- The app is in Brazilian Portuguese.
+- The app opens in English. You can switch to Brazilian Portuguese in **Settings**. The screenshots and the video still show it in Portuguese.
 - The core is Rust with [Tauri](https://tauri.app). The interface is plain HTML, CSS and JavaScript.
 
 ## Notice

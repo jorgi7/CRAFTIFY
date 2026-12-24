@@ -57,7 +57,7 @@ Também há um modo jogo: com um jogo em tela cheia na frente, as animações pa
 ## Como entrar
 
 1. Abra o painel acima e crie um app.
-2. Na tela de entrada do CRAFTIFY, abra **Usar meu próprio Client ID** e siga os passos. Ela mostra o endereço exato para colar no seu app do Spotify.
+2. Na tela de entrada do CRAFTIFY, clique em **Português**, abra **Usar meu próprio Client ID** e siga os passos. Ela mostra o endereço exato para colar no seu app do Spotify.
 3. Copie o **Client ID**, cole no CRAFTIFY e entre pela página do próprio Spotify.
 
 Este vídeo mostra cada passo (50 segundos, com som):
@@ -68,6 +68,7 @@ Nunca passe o seu **Client Secret** para ninguém. O CRAFTIFY não pede esse có
 
 ## Bom saber
 
+- O programa abre em inglês. Para usar em português, clique em **Português** na tela de entrada ou vá em **Settings** > **Language / Idioma**.
 - O código não está publicado aqui, só o programa pronto.
 - O motor é em Rust, com [Tauri](https://tauri.app). A interface é HTML, CSS e JavaScript puros.
 
