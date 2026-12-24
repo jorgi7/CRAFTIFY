@@ -4,7 +4,7 @@ Um player leve do Spotify para Windows, feito em Rust.
 
 > ⚠️ **Só funciona com Spotify Premium.** ⚠️
 
-[Read in English](README.md)
+**[Baixar para Windows](https://github.com/jorgi7/CRAFTIFY/releases/latest)** · [Read in English](README.md)
 
 ![Tela inicial](docs/home.png)
 
@@ -33,17 +33,25 @@ As imagens usam músicas e artistas inventados.
 - Spotify **Premium**
 - Um Client ID gratuito do [painel de desenvolvedor do Spotify](https://developer.spotify.com/dashboard)
 
+## Como instalar
+
+1. Baixe o `CRAFTIFY.zip` da [versão mais recente](https://github.com/jorgi7/CRAFTIFY/releases/latest).
+2. Tire o `Vitrola.exe` do zip e coloque em uma pasta sua.
+3. Abra. O Windows pode avisar que o editor é desconhecido, porque o programa não tem assinatura paga. Se você baixou desta página, clique em **Mais informações** e depois em **Executar assim mesmo**.
+
 ## Como entrar
 
 1. Abra o painel acima e crie um app.
 2. Na tela de entrada do CRAFTIFY, abra **Usar meu próprio Client ID** e siga os passos. Ela mostra o endereço exato para colar no seu app do Spotify.
 3. Copie o **Client ID**, cole no CRAFTIFY e entre pela página do próprio Spotify.
 
+Também há um [vídeo curto](https://github.com/jorgi7/CRAFTIFY/releases/latest) com cada passo, o `como-entrar.mp4`.
+
 Nunca passe o seu **Client Secret** para ninguém. O CRAFTIFY não pede esse código, e a sua senha só é digitada na página do Spotify.
 
 ## Bom saber
 
-- Ainda não há download público.
+- O código não está publicado aqui, só o programa pronto.
 - A janela do programa ainda mostra o primeiro nome dele, **Vitrola**.
 - O motor é em Rust, com [Tauri](https://tauri.app). A interface é HTML, CSS e JavaScript puros.
 
