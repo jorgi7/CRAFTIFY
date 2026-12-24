@@ -1,4 +1,52 @@
 # CRAFTIFY
-Spotify but rewritten in rust 
 
-⚠️IT ONLY WORKS IF YOU HAVE PREMIUM SPOTIFY⚠️
+A light Spotify player for Windows, built in Rust.
+
+> ⚠️ **It only works if you have Spotify Premium.** ⚠️
+
+[Leia em português](README.pt-BR.md)
+
+![Home screen](docs/home.png)
+
+## What it does
+
+- **Plays your Spotify:** search, playlists, liked songs, queue and device switching.
+- **Synced lyrics:** they follow the song and light up as it plays. Lyrics come from [LRCLIB](https://lrclib.net).
+- **Equalizer per device:** one setting for your headphones, another for your speakers. It switches by itself.
+- **Quick search:** press `Ctrl` `Alt` `B` in any program, type, hit `Enter`, and the song plays.
+- **Playlist tools:** search inside a playlist, sort it, drag songs around and find duplicates.
+- **DJ desk:** two decks to mix and record music files from your own PC.
+- **Mini player and performance mode:** performance mode closes the main window and leaves a small bar, to free up memory while you play.
+- **13 themes:** or make your own, with your colors and your photo.
+
+| Synced lyrics | Themes |
+| --- | --- |
+| ![Synced lyrics](docs/lyrics.png) | ![Themes](docs/themes.png) |
+
+![DJ desk with two decks](docs/dj.png)
+
+The screenshots use made-up songs and artists.
+
+## What you need
+
+- Windows 11 (the only version tested so far)
+- Spotify **Premium**
+- A free Client ID from the [Spotify developer dashboard](https://developer.spotify.com/dashboard)
+
+## Signing in
+
+1. Open the dashboard above and create an app.
+2. On the CRAFTIFY sign-in screen, open **Usar meu próprio Client ID** and follow the steps. It shows the exact address to paste into your Spotify app.
+3. Copy the **Client ID**, paste it into CRAFTIFY and sign in on Spotify's own page.
+
+Never share your **Client Secret**. CRAFTIFY does not ask for it, and your password is only typed on Spotify's page.
+
+## Good to know
+
+- There is no public download yet.
+- The app is in Brazilian Portuguese, and its window still shows its first name, **Vitrola**.
+- The core is Rust with [Tauri](https://tauri.app). The interface is plain HTML, CSS and JavaScript.
+
+## Notice
+
+This is a personal project. It is not made, endorsed or supported by Spotify. Spotify is a trademark of Spotify AB.
