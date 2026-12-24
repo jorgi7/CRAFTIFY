@@ -6,7 +6,7 @@ A light Spotify player for Windows, built in Rust.
 
 **[Download for Windows](https://github.com/jorgi7/CRAFTIFY/releases/latest)** · [Leia em português](README.pt-BR.md)
 
-![Home screen](docs/home.png)
+![Home screen](docs/en/home.png)
 
 ## What it does
 
@@ -22,9 +22,9 @@ A light Spotify player for Windows, built in Rust.
 
 | Synced lyrics | Themes |
 | --- | --- |
-| ![Synced lyrics](docs/lyrics.png) | ![Themes](docs/themes.png) |
+| ![Synced lyrics](docs/en/lyrics.png) | ![Themes](docs/en/themes.png) |
 
-![DJ desk with two decks](docs/dj.png)
+![DJ desk with two decks](docs/en/dj.png)
 
 The screenshots use made-up songs and artists.
 
@@ -62,14 +62,14 @@ It also has a game mode: when a full-screen game is in front, the animations sto
 
 This video shows every step (46 seconds, with sound):
 
-https://github.com/user-attachments/assets/57f5ff2b-f8a2-43d2-a2a6-bf63c8c1fc32
+https://github.com/user-attachments/assets/9d99444d-8ae7-4f43-80f9-f18ca3734b6a
 
 Never share your **Client Secret**. CRAFTIFY does not ask for it, and your password is only typed on Spotify's page.
 
 ## Good to know
 
 - The source code is not published here, only the finished app.
-- The app opens in English. You can switch to Brazilian Portuguese in **Settings**. The screenshots and the video still show it in Portuguese.
+- The app opens in English. You can switch to Brazilian Portuguese in **Settings**.
 - The core is Rust with [Tauri](https://tauri.app). The interface is plain HTML, CSS and JavaScript.
 
 ## Notice
