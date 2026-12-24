@@ -16,7 +16,8 @@ A light Spotify player for Windows, built in Rust.
 - **Quick search:** press `Ctrl` `Alt` `B` in any program, type, hit `Enter`, and the song plays.
 - **Playlist tools:** search inside a playlist, sort it, drag songs around and find duplicates.
 - **DJ desk:** two decks to mix and record music files from your own PC.
-- **Mini player and performance mode:** performance mode closes the main window and leaves a small bar, to free up memory while you play.
+- **Performance mode:** closes the main window and leaves a small bar, with the music still playing. In the demo test it dropped to about 11 MB of RAM in use.
+- **Mini player:** a small window that stays on top.
 - **13 themes:** or make your own, with your colors and your photo.
 
 | Synced lyrics | Themes |
@@ -26,6 +27,20 @@ A light Spotify player for Windows, built in Rust.
 ![DJ desk with two decks](docs/dj.png)
 
 The screenshots use made-up songs and artists.
+
+## Light on RAM
+
+Made for people who listen while they play. Turn on performance mode and CRAFTIFY gives almost all of its memory back to your game.
+
+| | RAM in use |
+| --- | --- |
+| Main window open | about 290 MB |
+| Performance mode, right after turning it on | 40 to 60 MB |
+| Performance mode, after 35 seconds | **about 11 MB** |
+
+Measured on Windows 11 in demo mode, adding up every process of the app. "In use" is the physical memory it holds at that moment. Windows still keeps about 400 MB reserved for it, which can go to the page file. Demo mode does not stream real songs, so expect somewhat higher numbers in daily use.
+
+It also has a game mode: when a full-screen game is in front, the animations stop and the CPU use falls to about 1%.
 
 ## What you need
 
@@ -45,7 +60,9 @@ The screenshots use made-up songs and artists.
 2. On the CRAFTIFY sign-in screen, open **Usar meu próprio Client ID** and follow the steps. It shows the exact address to paste into your Spotify app.
 3. Copy the **Client ID**, paste it into CRAFTIFY and sign in on Spotify's own page.
 
-There is also a [short video](https://github.com/jorgi7/CRAFTIFY/releases/latest) with every step, `como-entrar.mp4`, in Portuguese.
+This video shows every step (46 seconds, with sound):
+
+https://github.com/user-attachments/assets/0a5c7364-44c0-46ae-9c85-bb25984dd14d
 
 Never share your **Client Secret**. CRAFTIFY does not ask for it, and your password is only typed on Spotify's page.
 

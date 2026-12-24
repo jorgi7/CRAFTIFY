@@ -16,7 +16,8 @@ Um player leve do Spotify para Windows, feito em Rust.
 - **Busca rápida:** aperte `Ctrl` `Alt` `B` em qualquer programa, digite, dê `Enter` e a música toca.
 - **Ferramentas de playlist:** busque dentro da playlist, ordene, arraste músicas e ache as repetidas.
 - **Mesa de DJ:** dois discos para mixar e gravar os arquivos de música do seu PC.
-- **Mini player e modo desempenho:** o modo desempenho fecha a janela principal e deixa só uma barrinha, para liberar memória enquanto você joga.
+- **Modo desempenho:** fecha a janela principal e deixa só uma barrinha, com a música tocando. No teste de demonstração, caiu para cerca de 11 MB de RAM em uso.
+- **Mini player:** uma janelinha que fica por cima das outras.
 - **13 temas:** ou monte o seu, com as suas cores e a sua foto.
 
 | Letra sincronizada | Temas |
@@ -26,6 +27,20 @@ Um player leve do Spotify para Windows, feito em Rust.
 ![Mesa de DJ com dois discos](docs/dj.png)
 
 As imagens usam músicas e artistas inventados.
+
+## Leve na RAM
+
+Feito para quem ouve música enquanto joga. Ligue o modo desempenho e o CRAFTIFY devolve quase toda a memória para o seu jogo.
+
+| | RAM em uso |
+| --- | --- |
+| Janela principal aberta | cerca de 290 MB |
+| Modo desempenho, logo depois de ligar | 40 a 60 MB |
+| Modo desempenho, depois de 35 segundos | **cerca de 11 MB** |
+
+Medido no Windows 11, no modo demonstração, somando todos os processos do programa. "Em uso" é a memória física ocupada naquele momento. O Windows ainda guarda cerca de 400 MB reservados para ele, que podem ir para o arquivo de paginação. A demonstração não toca músicas de verdade, então no dia a dia o uso deve ser um pouco maior.
+
+Também há um modo jogo: com um jogo em tela cheia na frente, as animações param e o uso de CPU cai para cerca de 1%.
 
 ## O que você precisa
 
@@ -45,7 +60,9 @@ As imagens usam músicas e artistas inventados.
 2. Na tela de entrada do CRAFTIFY, abra **Usar meu próprio Client ID** e siga os passos. Ela mostra o endereço exato para colar no seu app do Spotify.
 3. Copie o **Client ID**, cole no CRAFTIFY e entre pela página do próprio Spotify.
 
-Também há um [vídeo curto](https://github.com/jorgi7/CRAFTIFY/releases/latest) com cada passo, o `como-entrar.mp4`.
+Este vídeo mostra cada passo (50 segundos, com som):
+
+https://github.com/user-attachments/assets/a4a8037e-dac4-49ce-9094-e559c6bfb9b9
 
 Nunca passe o seu **Client Secret** para ninguém. O CRAFTIFY não pede esse código, e a sua senha só é digitada na página do Spotify.
 
