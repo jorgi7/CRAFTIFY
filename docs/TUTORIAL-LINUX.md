@@ -19,6 +19,8 @@ Install what it needs. On **Arch**:
 sudo pacman -Syu --needed webkit2gtk-4.1 libpulse libayatana-appindicator
 ```
 
+> ⚠️ This command **updates your whole system**, not just these packages. Save your work first and restart your PC when it finishes: programs that were already open, like your desktop bar, may show scrambled text until you do.
+
 On **Ubuntu** or **Debian**:
 
 ```sh

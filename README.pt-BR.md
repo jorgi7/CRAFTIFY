@@ -128,6 +128,8 @@ Para PCs Intel e AMD de 64 bits.
 sudo pacman -Syu --needed webkit2gtk-4.1 libpulse libayatana-appindicator
 ```
 
+> ⚠️ Esse comando **atualiza o sistema inteiro**, não só esses pacotes. Salve suas coisas antes e reinicie o PC quando terminar: programas que já estavam abertos, como a barra do sistema, podem ficar com as letras trocadas até lá.
+
    No **Ubuntu** ou **Debian**:
 
 ```sh
