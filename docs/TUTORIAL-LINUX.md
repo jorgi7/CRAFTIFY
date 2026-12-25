@@ -13,13 +13,18 @@ Test version, for 64-bit Intel and AMD PCs. It is a real app with its own window
 
 If you used the version that opened in Chrome, close it first.
 
-Install what it needs. On **Arch**:
+### 1. Install what it needs
+
+On **Arch**:
 
 ```sh
-sudo pacman -Syu --needed webkit2gtk-4.1 libpulse libayatana-appindicator
+sudo pacman -S --needed webkit2gtk-4.1 libpulse libayatana-appindicator
 ```
 
-> ⚠️ This command **updates your whole system**, not just these packages. Save your work first and restart your PC when it finishes: programs that were already open, like your desktop bar, may show scrambled text until you do.
+> [!WARNING]
+> **On Arch, don't run `pacman -Syu` just to install Craftify.** It updates your whole system. One PC ended up with scrambled text in its bar and, after a restart, a black screen, because Hyprland 0.57 no longer reads `hyprland.conf`. The command here installs **only what is missing**. If `pacman` shows a huge list, answer `n`.
+>
+> If you get a 404 error, your package list is old: update your system another day, with time and a copy of your settings, then come back. Don't use `pacman -Sy` with a package name, because it mixes versions.
 
 On **Ubuntu** or **Debian**:
 
@@ -29,13 +34,26 @@ sudo apt install libwebkit2gtk-4.1-0 pulseaudio-utils libayatana-appindicator3-1
 
 `libpulse` (or `pulseaudio-utils`) makes the equalizer and the bars work. `libayatana-appindicator` is the tray icon; on GNOME it also needs the AppIndicator extension.
 
-Then, in the folder with `Craftify-linux.tar.gz`:
+### 2. Install Craftify
+
+Without `sudo`:
 
 ```sh
-tar xzf Craftify-linux.tar.gz && ./craftify --install
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-linux.tar.gz | tar xz -C /tmp && /tmp/craftify --install
 ```
 
-It shows up in your app menu as **Craftify**. `sudo` is only for the packages above, Craftify doesn't need it.
+### 3. Turn on the bars and the equalizer
+
+> [!IMPORTANT]
+> In version 0.4.0, anyone on **PipeWire** (Arch, Fedora and recent Ubuntu) needs this step. Without it the music plays, but the bars don't move and the equalizer changes nothing.
+
+```sh
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/linux/corrigir-som.sh | bash
+```
+
+Also without `sudo`, and it doesn't touch your system's sound. If Craftify was already open, quit it completely with `~/.local/bin/craftify --quit`. If you ever install Craftify again, repeat this step.
+
+It shows up in your app menu as **Craftify**. `sudo` is only for the packages, Craftify doesn't need it.
 
 ## 2. Sign in
 
@@ -52,7 +70,7 @@ If you already use Craftify on another computer, you can use the same Client ID.
 The sound comes from **Soloist**, a small player made by Spotify. Craftify shows a window for each step:
 
 1. **Download from Spotify**: about 15 MB, straight from Spotify.
-2. **Paste your key**: click **Open the page**, sign in, create the key, copy it, paste it into Craftify and click **Save**.
+2. **Paste your key**: click **Open the page** (if it doesn't open, paste `https://developer.spotify.com/dashboard/soloist` into your browser), sign in, create the key, copy it, paste it into Craftify and click **Save**.
 3. **Connect once from the Spotify app**: on your phone (or in the Spotify app on this same computer), play a song, open the device list and pick **Craftify (your PC name)**. The window closes by itself when it works.
 
 Steps 2 and 3 are only for the first time. **After that you don't need the phone anymore**: search, playlists, queue, next and volume are all picked on your computer.
@@ -112,6 +130,22 @@ sed -i '/FORCE_SHM/!{s#^Exec="#Exec=env "#;s#^Exec=env #Exec=env WEBKIT_DISABLE_
 ```
 
 If you install Craftify again, you may need to repeat the last command.
+
+## Uninstalling
+
+To remove Craftify and **keep** your sign-in and settings:
+
+```sh
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/linux/desinstalar.sh | bash
+```
+
+To remove **everything**, including sign-in, key and settings:
+
+```sh
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/linux/desinstalar.sh | bash -s tudo
+```
+
+Your music and mixes stay. The packages from the first step stay too, because other programs may use them.
 
 ## What's inside
 

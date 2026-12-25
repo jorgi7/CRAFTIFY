@@ -126,37 +126,71 @@ curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-
 
 Para PCs Intel e AMD de 64 bits.
 
-1. Instale os pacotes que ele usa. No **Arch**:
+#### 1. Instale o que ele precisa
+
+No **Arch**:
 
 ```sh
-sudo pacman -Syu --needed webkit2gtk-4.1 libpulse libayatana-appindicator
+sudo pacman -S --needed webkit2gtk-4.1 libpulse libayatana-appindicator
 ```
 
-> ⚠️ Esse comando **atualiza o sistema inteiro**, não só esses pacotes. Salve suas coisas antes e reinicie o PC quando terminar: programas que já estavam abertos, como a barra do sistema, podem ficar com as letras trocadas até lá.
+> [!WARNING]
+> **No Arch, não use `pacman -Syu` só para instalar o Craftify.** Ele atualiza o sistema inteiro. Um PC ficou com as letras da barra trocadas e, depois de reiniciar, com a tela preta, porque o Hyprland 0.57 parou de ler o `hyprland.conf`. O comando daqui instala **só o que falta**. Se o `pacman` mostrar uma lista enorme, responda `n`.
+>
+> Se der erro 404, a sua lista de pacotes está velha: atualize o sistema outro dia, com calma e com uma cópia das suas configurações, e depois volte aqui. Não use `pacman -Sy` com nome de pacote, porque isso mistura versões.
 
-   No **Ubuntu** ou **Debian**:
+No **Ubuntu** ou **Debian**:
 
 ```sh
 sudo apt install libwebkit2gtk-4.1-0 pulseaudio-utils libayatana-appindicator3-1
 ```
 
-2. Instale o Craftify, sem `sudo`:
+#### 2. Instale o Craftify
+
+Sem `sudo`:
 
 ```sh
 curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-linux.tar.gz | tar xz -C /tmp && /tmp/craftify --install
 ```
 
-3. Abra o **Craftify** pelo menu de programas e siga o vídeo ou o [tutorial escrito](docs/TUTORIAL-LINUX.pt-BR.md).
+#### 3. Ligue as cavas e o equalizador
 
-> **NVIDIA:** a janela ficou transparente ou pela metade? [Veja o conserto](docs/TUTORIAL-LINUX.pt-BR.md#janela-transparente-ou-pela-metade-nvidia).
->
-> **O equalizador não muda nada e as cavas ficam paradas?** [Conserte com um comando](docs/TUTORIAL-LINUX.pt-BR.md#equalizador-e-cavas-parados-pipewire).
+> [!IMPORTANT]
+> Na versão 0.4.0, quem usa **PipeWire** (Arch, Fedora e Ubuntu novos) precisa deste passo. Sem ele, a música toca, mas as cavas ficam paradas e o equalizador não muda nada.
+
+```sh
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/linux/corrigir-som.sh | bash
+```
+
+Também sem `sudo`, e não mexe no som do sistema. Se o Craftify já estava aberto, feche ele de vez com `~/.local/bin/craftify --quit`. Se um dia você instalar o Craftify de novo, repita este passo.
+
+#### 4. Abra e entre
+
+Abra o **Craftify** pelo menu de programas e siga o vídeo ou o [tutorial escrito](docs/TUTORIAL-LINUX.pt-BR.md).
+
+> **Tem placa NVIDIA e a janela ficou transparente ou pela metade?** [Veja o conserto](docs/TUTORIAL-LINUX.pt-BR.md#janela-transparente-ou-pela-metade-nvidia).
 
 **🎬 Vídeo do Linux: da instalação à primeira música** (1 minuto, com som)
 
 https://github.com/user-attachments/assets/83693ec0-b90e-4854-a110-2ce37f90be61
 
 O vídeo não abriu? [Baixe aqui](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/tutorial-linux.mp4).
+
+#### Como desinstalar no Linux
+
+Para tirar o Craftify e **guardar** o login e os ajustes:
+
+```sh
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/linux/desinstalar.sh | bash
+```
+
+Para tirar **tudo**, com login, chave e ajustes:
+
+```sh
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/linux/desinstalar.sh | bash -s tudo
+```
+
+Suas músicas e seus mixes ficam. Os pacotes do primeiro passo também ficam, porque outros programas podem usar os mesmos.
 
 ---
 

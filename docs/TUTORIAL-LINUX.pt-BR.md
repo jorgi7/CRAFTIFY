@@ -13,13 +13,18 @@ Versão de teste, para PCs Intel e AMD de 64 bits. É um programa próprio, com 
 
 Se você usava a versão que abria no Chrome, feche ela antes.
 
-Instale o que ele precisa. No **Arch**:
+### 1. Instale o que ele precisa
+
+No **Arch**:
 
 ```sh
-sudo pacman -Syu --needed webkit2gtk-4.1 libpulse libayatana-appindicator
+sudo pacman -S --needed webkit2gtk-4.1 libpulse libayatana-appindicator
 ```
 
-> ⚠️ Esse comando **atualiza o sistema inteiro**, não só esses pacotes. Salve suas coisas antes e reinicie o PC quando terminar: programas que já estavam abertos, como a barra do sistema, podem ficar com as letras trocadas até lá.
+> [!WARNING]
+> **No Arch, não use `pacman -Syu` só para instalar o Craftify.** Ele atualiza o sistema inteiro. Um PC ficou com as letras da barra trocadas e, depois de reiniciar, com a tela preta, porque o Hyprland 0.57 parou de ler o `hyprland.conf`. O comando daqui instala **só o que falta**. Se o `pacman` mostrar uma lista enorme, responda `n`.
+>
+> Se der erro 404, a sua lista de pacotes está velha: atualize o sistema outro dia, com calma e com uma cópia das suas configurações, e depois volte aqui. Não use `pacman -Sy` com nome de pacote, porque isso mistura versões.
 
 No **Ubuntu** ou **Debian**:
 
@@ -29,13 +34,26 @@ sudo apt install libwebkit2gtk-4.1-0 pulseaudio-utils libayatana-appindicator3-1
 
 O `libpulse` (ou `pulseaudio-utils`) faz o equalizador e as cavas funcionarem. O `libayatana-appindicator` é o ícone na bandeja; no GNOME ele também precisa da extensão AppIndicator.
 
-Depois, na pasta onde está o `Craftify-linux.tar.gz`:
+### 2. Instale o Craftify
+
+Sem `sudo`:
 
 ```sh
-tar xzf Craftify-linux.tar.gz && ./craftify --install
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-linux.tar.gz | tar xz -C /tmp && /tmp/craftify --install
 ```
 
-Ele aparece no menu de programas como **Craftify**. O `sudo` é só para os pacotes de cima, o Craftify não precisa dele.
+### 3. Ligue as cavas e o equalizador
+
+> [!IMPORTANT]
+> Na versão 0.4.0, quem usa **PipeWire** (Arch, Fedora e Ubuntu novos) precisa deste passo. Sem ele, a música toca, mas as cavas ficam paradas e o equalizador não muda nada.
+
+```sh
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/linux/corrigir-som.sh | bash
+```
+
+Também sem `sudo`, e não mexe no som do sistema. Se o Craftify já estava aberto, feche ele de vez com `~/.local/bin/craftify --quit`. Se um dia você instalar o Craftify de novo, repita este passo.
+
+Ele aparece no menu de programas como **Craftify**. O `sudo` é só para os pacotes, o Craftify não precisa dele.
 
 ## 2. Entrar com a sua conta
 
@@ -54,7 +72,7 @@ Se você já usa o Craftify em outro computador, pode usar o mesmo Client ID.
 O som vem do **Soloist**, um tocador pequeno feito pelo próprio Spotify. O Craftify mostra uma janela para cada passo:
 
 1. **Baixar do Spotify**: são uns 15 MB, direto do Spotify.
-2. **Cole a sua chave**: clique em **Abrir a página**, entre com a sua conta, crie a chave, copie, cole no Craftify e clique em **Salvar**.
+2. **Cole a sua chave**: clique em **Abrir a página** (se não abrir, copie `https://developer.spotify.com/dashboard/soloist` no navegador), entre com a sua conta, crie a chave, copie, cole no Craftify e clique em **Salvar**.
 3. **Conecte uma vez pelo app do Spotify**: no celular (ou no app do Spotify do próprio computador), toque uma música, abra a lista de aparelhos e escolha **Craftify (nome do seu PC)**. A janela fecha sozinha quando der certo.
 
 Os passos 2 e 3 são só da primeira vez. **Depois disso você não precisa mais do celular**: busca, playlists, fila, próxima e volume, tudo é escolhido no computador.
@@ -114,6 +132,22 @@ sed -i '/FORCE_SHM/!{s#^Exec="#Exec=env "#;s#^Exec=env #Exec=env WEBKIT_DISABLE_
 ```
 
 Se você instalar o Craftify de novo, pode ser preciso repetir o último comando.
+
+## Desinstalar
+
+Para tirar o Craftify e **guardar** o login e os ajustes:
+
+```sh
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/linux/desinstalar.sh | bash
+```
+
+Para tirar **tudo**, com login, chave e ajustes:
+
+```sh
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/linux/desinstalar.sh | bash -s tudo
+```
+
+Suas músicas e seus mixes ficam. Os pacotes do primeiro passo também ficam, porque outros programas podem usar os mesmos.
 
 ## O que tem dentro
 

@@ -126,37 +126,71 @@ curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-
 
 For 64-bit Intel and AMD PCs.
 
-1. Install the packages it uses. On **Arch**:
+#### 1. Install what it needs
+
+On **Arch**:
 
 ```sh
-sudo pacman -Syu --needed webkit2gtk-4.1 libpulse libayatana-appindicator
+sudo pacman -S --needed webkit2gtk-4.1 libpulse libayatana-appindicator
 ```
 
-> ⚠️ This command **updates your whole system**, not just these packages. Save your work first and restart your PC when it finishes: programs that were already open, like your desktop bar, may show scrambled text until you do.
+> [!WARNING]
+> **On Arch, don't run `pacman -Syu` just to install Craftify.** It updates your whole system. One PC ended up with scrambled text in its bar and, after a restart, a black screen, because Hyprland 0.57 no longer reads `hyprland.conf`. The command here installs **only what is missing**. If `pacman` shows a huge list, answer `n`.
+>
+> If you get a 404 error, your package list is old: update your system another day, with time and a copy of your settings, then come back. Don't use `pacman -Sy` with a package name, because it mixes versions.
 
-   On **Ubuntu** or **Debian**:
+On **Ubuntu** or **Debian**:
 
 ```sh
 sudo apt install libwebkit2gtk-4.1-0 pulseaudio-utils libayatana-appindicator3-1
 ```
 
-2. Install Craftify, without `sudo`:
+#### 2. Install Craftify
+
+Without `sudo`:
 
 ```sh
 curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-linux.tar.gz | tar xz -C /tmp && /tmp/craftify --install
 ```
 
-3. Open **Craftify** from your app menu and follow the video or the [written tutorial](docs/TUTORIAL-LINUX.md).
+#### 3. Turn on the bars and the equalizer
 
-> **NVIDIA:** is the window see-through or half-drawn? [Here is the fix](docs/TUTORIAL-LINUX.md#see-through-or-half-drawn-window-nvidia).
->
-> **The equalizer changes nothing and the bars don't move?** [Fix it with one command](docs/TUTORIAL-LINUX.md#equalizer-and-bars-not-working-pipewire).
+> [!IMPORTANT]
+> In version 0.4.0, anyone on **PipeWire** (Arch, Fedora and recent Ubuntu) needs this step. Without it the music plays, but the bars don't move and the equalizer changes nothing.
+
+```sh
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/linux/corrigir-som.sh | bash
+```
+
+Also without `sudo`, and it doesn't touch your system's sound. If Craftify was already open, quit it completely with `~/.local/bin/craftify --quit`. If you ever install Craftify again, repeat this step.
+
+#### 4. Open it and sign in
+
+Open **Craftify** from your app menu and follow the video or the [written tutorial](docs/TUTORIAL-LINUX.md).
+
+> **Have an NVIDIA card and the window is see-through or half-drawn?** [Here is the fix](docs/TUTORIAL-LINUX.md#see-through-or-half-drawn-window-nvidia).
 
 **🎬 Linux video: from install to the first song** (1 minute, in Portuguese)
 
 https://github.com/user-attachments/assets/83693ec0-b90e-4854-a110-2ce37f90be61
 
 Video not opening? [Download it](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/tutorial-linux.mp4).
+
+#### Uninstalling on Linux
+
+To remove Craftify and **keep** your sign-in and settings:
+
+```sh
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/linux/desinstalar.sh | bash
+```
+
+To remove **everything**, including sign-in, key and settings:
+
+```sh
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/linux/desinstalar.sh | bash -s tudo
+```
+
+Your music and mixes stay. The packages from the first step stay too, because other programs may use them.
 
 ---
 
