@@ -85,6 +85,10 @@ https://github.com/user-attachments/assets/c438e876-04fb-41e8-8ce0-633f99724226
 
 O vídeo não abriu? [Baixe aqui](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/como-entrar.mp4).
 
+**Como desinstalar**
+
+Baixe o [`Desinstalar-Craftify.exe`](https://github.com/jorgi7/CRAFTIFY/raw/main/windows/Desinstalar-Craftify.exe) e abra. Ele mostra o que vai sair antes de você confirmar: o programa, os atalhos e, se você quiser, o login e os ajustes. Seus mixes da mesa de DJ ficam. O Windows pode dar o mesmo aviso de editor desconhecido.
+
 ---
 
 ### macOS com chip Apple

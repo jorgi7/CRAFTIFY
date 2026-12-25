@@ -85,6 +85,10 @@ https://github.com/user-attachments/assets/d42c975a-ec63-4d71-a8e6-bc45311ccf2b
 
 Video not opening? [Download it](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/how-to-sign-in.mp4).
 
+**Uninstalling**
+
+Download [`Desinstalar-Craftify.exe`](https://github.com/jorgi7/CRAFTIFY/raw/main/windows/Desinstalar-Craftify.exe) and open it. It shows what will go before you confirm: the program, its shortcuts and, if you want, your sign-in and settings. Your DJ mixes stay. Windows may show the same unknown publisher warning.
+
 ---
 
 ### macOS with an Apple chip
