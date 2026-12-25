@@ -9,7 +9,7 @@ A light Spotify player built in Rust, for Windows, Mac and Linux.
 <h3 align="center">Choose your operating system</h3>
 <p align="center">
 <a href="https://github.com/jorgi7/CRAFTIFY/releases/latest/download/CRAFTIFY.zip"><img src="docs/os/windows.svg" width="200" alt="Download for Windows"></a>
-<a href="#mac"><img src="docs/os/mac.svg" width="200" alt="Install on Mac"></a>
+<a href="#macos-with-an-apple-chip"><img src="docs/os/mac.svg" width="200" alt="Install on Mac"></a>
 <a href="#linux"><img src="docs/os/linux.svg" width="200" alt="Install on Linux"></a>
 </p>
 
@@ -59,57 +59,96 @@ It also has a game mode: when a full-screen game is in front, the animations sto
 
 ## Install
 
+Pick your system. Each one has its download, the steps and the video.
+
+| System | Download | Steps and video |
+| --- | --- | --- |
+| **Windows 11** | [`CRAFTIFY.zip`](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/CRAFTIFY.zip) | [See](#windows) |
+| **macOS, Apple chip** (M1 to M5) | [`Craftify-mac.zip`](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-mac.zip) | [See](#macos-with-an-apple-chip) |
+| **macOS, Intel** | [`Craftify-mac-intel.tar.gz`](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-mac-intel.tar.gz) | [See](#macos-with-intel) |
+| **Linux**, 64-bit | [`Craftify-linux.tar.gz`](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-linux.tar.gz) | [See](#linux) |
+
+Not sure which chip your Mac has? Click the apple in the corner of the screen, then **About This Mac**.
+
+---
+
 ### Windows
 
-1. Get `CRAFTIFY.zip` from the [latest release](https://github.com/jorgi7/CRAFTIFY/releases/latest).
+1. Download [`CRAFTIFY.zip`](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/CRAFTIFY.zip).
 2. Take `Craftify.exe` out of the zip and put it in a folder of yours.
 3. Open it. Windows may warn about an unknown publisher, because the app has no paid signature. If you got it from this page, choose **More info** and then **Run anyway**.
+4. Sign in with your Spotify, as in the video or in [Signing in](#signing-in).
 
-### Mac
+**🎬 Windows video: how to sign in** (46 seconds, with sound)
 
-There are two versions. To see which chip you have, open the  menu > **About This Mac**.
+https://github.com/user-attachments/assets/9d99444d-8ae7-4f43-80f9-f18ca3734b6a
 
-| Your Mac | What to download |
-| --- | --- |
-| **Apple chip** (M1, M2, M3, M4, M5) | [`Craftify-mac.zip`](https://github.com/jorgi7/CRAFTIFY/releases/download/v0.4.0-beta.1/Craftify-mac.zip) |
-| **Intel** | [`Craftify-mac-intel.tar.gz`](https://github.com/jorgi7/CRAFTIFY/releases/download/v0.4.0-beta.1/Craftify-mac-intel.tar.gz) |
+Video not opening? [Download it](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/how-to-sign-in.mp4).
 
-**Apple chip** (macOS 13 or newer)
+---
 
-1. Open `Craftify-mac.zip` and drag **Craftify** to **Applications**.
-2. Follow the [Mac tutorial](docs/TUTORIAL-MAC.md) or the [1-minute video, in Portuguese](https://github.com/jorgi7/CRAFTIFY/releases/download/v0.4.0-beta.1/tutorial-mac.mp4). It covers the Mac security warning and how to turn on the sound.
+### macOS with an Apple chip
 
-**Intel** (macOS 11 or newer)
+For M1, M2, M3, M4 and M5, with macOS 13 or newer.
 
-The Spotify player used by the new version only exists for Apple chips. So on Intel, Craftify is version 0.3.0, which opens in a [Google Chrome](https://www.google.com/chrome/) window. It has search, playlists, lyrics, themes and the Spotify deck, but no equalizer, no desk for your own files, no mini player and no global shortcuts. With Chrome installed, open **Terminal** and paste:
+1. Download and open [`Craftify-mac.zip`](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-mac.zip).
+2. Drag **Craftify** to **Applications** and open it.
+3. Follow the video or the [written tutorial](docs/TUTORIAL-MAC.md). They cover the Mac security warning and how to turn on the sound.
+
+**🎬 Mac video: from install to the first song** (1 minute, in Portuguese)
+
+https://github.com/user-attachments/assets/0c666d0c-097d-4dc6-baec-38f2167b8076
+
+Video not opening? [Download it](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/tutorial-mac.mp4).
+
+---
+
+### macOS with Intel
+
+For macOS 11 or newer. The Spotify player used by the new version only exists for Apple chips, so here Craftify is version 0.3.0, which opens in a [Google Chrome](https://www.google.com/chrome/) window. It has search, playlists, lyrics, themes and the Spotify deck, but no equalizer, no desk for your own files, no mini player and no global shortcuts.
+
+1. Install [Google Chrome](https://www.google.com/chrome/).
+2. Open **Terminal** and paste:
 
 ```sh
-curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/download/v0.4.0-beta.1/Craftify-mac-intel.tar.gz | tar xz -C /Applications && open /Applications/Craftify.app
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-mac-intel.tar.gz | tar xz -C /Applications && open /Applications/Craftify.app
 ```
 
-The Mac video and tutorial are for the Apple chip version. On Intel, just follow [how to sign in](#sign-in).
+3. Sign in with your Spotify, as in [Signing in](#signing-in). The [Windows video](#windows) works for you too: the sign-in screen is the same.
+
+---
 
 ### Linux
 
-For 64-bit Intel and AMD PCs. Install the packages it uses. On Arch:
+For 64-bit Intel and AMD PCs.
+
+1. Install the packages it uses. On **Arch**:
 
 ```sh
 sudo pacman -Syu --needed webkit2gtk-4.1 libpulse libayatana-appindicator
 ```
 
-On Ubuntu or Debian:
+   On **Ubuntu** or **Debian**:
 
 ```sh
 sudo apt install libwebkit2gtk-4.1-0 pulseaudio-utils libayatana-appindicator3-1
 ```
 
-Then Craftify itself, without `sudo`:
+2. Install Craftify, without `sudo`:
 
 ```sh
-curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/download/v0.4.0-beta.1/Craftify-linux.tar.gz | tar xz -C /tmp && /tmp/craftify --install
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-linux.tar.gz | tar xz -C /tmp && /tmp/craftify --install
 ```
 
-It shows up in your app menu. The rest is in the [Linux tutorial](docs/TUTORIAL-LINUX.md) and the [1-minute video, in Portuguese](https://github.com/jorgi7/CRAFTIFY/releases/download/v0.4.0-beta.1/tutorial-linux.mp4).
+3. Open **Craftify** from your app menu and follow the video or the [written tutorial](docs/TUTORIAL-LINUX.md).
+
+**🎬 Linux video: from install to the first song** (1 minute, in Portuguese)
+
+https://github.com/user-attachments/assets/83693ec0-b90e-4854-a110-2ce37f90be61
+
+Video not opening? [Download it](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/tutorial-linux.mp4).
+
+---
 
 ### What is different on Apple chip Macs and Linux
 
@@ -132,11 +171,7 @@ To look for updates, Craftify asks this GitHub page when it opens and every 6 ho
 2. On the CRAFTIFY sign-in screen, open **Use my own Client ID** and follow the steps. It shows the exact address to paste into your Spotify app.
 3. Copy the **Client ID**, paste it into CRAFTIFY and sign in on Spotify's own page.
 
-This video shows every step (46 seconds, with sound):
-
-https://github.com/user-attachments/assets/9d99444d-8ae7-4f43-80f9-f18ca3734b6a
-
-If the video does not open here, as in the GitHub app, [download it](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/how-to-sign-in.mp4).
+The [Windows video](#windows) shows each of these steps.
 
 Never share your **Client Secret**. CRAFTIFY does not ask for it, and your password is only typed on Spotify's page.
 
