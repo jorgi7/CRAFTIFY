@@ -4,6 +4,8 @@ A light Spotify player built in Rust, for Windows, Mac and Linux.
 
 > ⚠️ **It only works if you have Spotify Premium.** ⚠️
 
+> 🧪 **All of Craftify is still in beta, on every system.** Found a bug? Message me on Discord: **@8ga6**
+
 <h3 align="center">Choose your operating system</h3>
 <p align="center">
 <a href="https://github.com/jorgi7/CRAFTIFY/releases/latest/download/CRAFTIFY.zip"><img src="docs/os/windows.svg" width="200" alt="Download for Windows"></a>
@@ -11,7 +13,7 @@ A light Spotify player built in Rust, for Windows, Mac and Linux.
 <a href="#linux"><img src="docs/os/linux.svg" width="200" alt="Install on Linux"></a>
 </p>
 
-Mac and Linux are in beta. · [Leia em português](README.pt-BR.md)
+[Leia em português](README.pt-BR.md)
 
 ![Home screen](docs/en/home.png)
 
@@ -51,7 +53,7 @@ It also has a game mode: when a full-screen game is in front, the animations sto
 
 ## What you need
 
-- Windows 11, or a Mac or Linux PC with Google Chrome (beta)
+- Windows 11, a Mac (Apple chip or Intel) or a 64-bit Linux PC
 - Spotify **Premium**
 - A free Client ID from the [Spotify developer dashboard](https://developer.spotify.com/dashboard)
 
@@ -65,27 +67,58 @@ It also has a game mode: when a full-screen game is in front, the animations sto
 
 ### Mac
 
-Beta. You need macOS 11 or newer and [Google Chrome](https://www.google.com/chrome/). Open **Terminal** and paste this:
+There are two versions. To see which chip you have, open the  menu > **About This Mac**.
+
+| Your Mac | What to download |
+| --- | --- |
+| **Apple chip** (M1, M2, M3, M4, M5) | [`Craftify-mac.zip`](https://github.com/jorgi7/CRAFTIFY/releases/download/v0.4.0-beta.1/Craftify-mac.zip) |
+| **Intel** | [`Craftify-mac-intel.tar.gz`](https://github.com/jorgi7/CRAFTIFY/releases/download/v0.4.0-beta.1/Craftify-mac-intel.tar.gz) |
+
+**Apple chip** (macOS 13 or newer)
+
+1. Open `Craftify-mac.zip` and drag **Craftify** to **Applications**.
+2. Follow the [Mac tutorial](docs/TUTORIAL-MAC.md) or the [1-minute video, in Portuguese](https://github.com/jorgi7/CRAFTIFY/releases/download/v0.4.0-beta.1/tutorial-mac.mp4). It covers the Mac security warning and how to turn on the sound.
+
+**Intel** (macOS 11 or newer)
+
+The Spotify player used by the new version only exists for Apple chips. So on Intel, Craftify is version 0.3.0, which opens in a [Google Chrome](https://www.google.com/chrome/) window. It has search, playlists, lyrics, themes and the Spotify deck, but no equalizer, no desk for your own files, no mini player and no global shortcuts. With Chrome installed, open **Terminal** and paste:
 
 ```sh
-curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-mac.tar.gz | tar xz -C /Applications && open /Applications/Craftify.app
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/download/v0.4.0-beta.1/Craftify-mac-intel.tar.gz | tar xz -C /Applications && open /Applications/Craftify.app
 ```
 
-It goes to your Applications folder. The app has no paid Apple signature, so a copy downloaded with the browser may be blocked. The command above avoids that.
+The Mac video and tutorial are for the Apple chip version. On Intel, just follow [how to sign in](#sign-in).
 
 ### Linux
 
-Beta, for 64-bit Intel and AMD PCs. You need `curl` and Google Chrome (on Arch it is `google-chrome`, in the AUR). Paste this in a terminal:
+For 64-bit Intel and AMD PCs. Install the packages it uses. On Arch:
 
 ```sh
-curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-linux.tar.gz | tar xz -C /tmp && /tmp/craftify --install
+sudo pacman -Syu --needed webkit2gtk-4.1 libpulse libayatana-appindicator
 ```
 
-It adds Craftify to your app menu. No root needed.
+On Ubuntu or Debian:
 
-### What is different on Mac and Linux
+```sh
+sudo apt install libwebkit2gtk-4.1-0 pulseaudio-utils libayatana-appindicator3-1
+```
 
-Craftify opens in its own Chrome window, with a separate profile, because Spotify's protected audio does not play in the other options. It has search, playlists, lyrics, themes and the Spotify deck. The equalizer, performance mode, mini player, global shortcuts and mixing your own files are only on Windows for now. The memory numbers above are for Windows.
+Then Craftify itself, without `sudo`:
+
+```sh
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/download/v0.4.0-beta.1/Craftify-linux.tar.gz | tar xz -C /tmp && /tmp/craftify --install
+```
+
+It shows up in your app menu. The rest is in the [Linux tutorial](docs/TUTORIAL-LINUX.md) and the [1-minute video, in Portuguese](https://github.com/jorgi7/CRAFTIFY/releases/download/v0.4.0-beta.1/tutorial-linux.mp4).
+
+### What is different on Apple chip Macs and Linux
+
+It is the same Craftify, as a real app, without Chrome: equalizer, full DJ desk, mini player, quick search, shortcuts and performance mode. Two things are different:
+
+- The sound comes from **Soloist**, a player made by Spotify that Craftify downloads for you. The first time, you create a free key and connect from the Spotify app. After that, everything is picked on your computer.
+- On Linux with **Wayland**, global shortcuts are created in your system settings, and the system decides where windows go.
+
+The memory numbers above are for Windows.
 
 ## Updates
 
