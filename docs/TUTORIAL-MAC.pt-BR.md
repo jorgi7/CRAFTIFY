@@ -1,6 +1,6 @@
 # Craftify no Mac
 
-Versão de teste, para Macs com chip Apple (M1 até M5). É um programa próprio, com a janela dele. Se o seu Mac é **Intel**, use a [outra versão](https://github.com/jorgi7/CRAFTIFY/blob/main/README.pt-BR.md#mac).
+Versão de teste, para Macs com chip Apple (M1 até M5). É um programa próprio, com a janela dele. Se o seu Mac é **Intel**, use a [outra versão](https://github.com/jorgi7/CRAFTIFY/blob/main/README.pt-BR.md#macos-com-intel).
 
 ## Antes de começar
 

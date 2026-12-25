@@ -1,6 +1,6 @@
 # Craftify on Mac
 
-Test version, for Macs with an Apple chip (M1 to M5). It is a real app with its own window. If your Mac is **Intel**, use the [other version](https://github.com/jorgi7/CRAFTIFY#mac).
+Test version, for Macs with an Apple chip (M1 to M5). It is a real app with its own window. If your Mac is **Intel**, use the [other version](https://github.com/jorgi7/CRAFTIFY#macos-with-intel).
 
 ## Before you start
 
