@@ -16,7 +16,7 @@ main() {
     echo "Craftify nao esta instalado. / Craftify is not installed."; exit 1
   fi
   if [ "${1:-}" = desfazer ]; then
-    sed -i -E 's#^(Exec=env )"PATH=[^"]*craftify-som[^"]*" #\1#; s#^Exec=env "([^"=]*)"#Exec="\1"#' "$app"
+    sed -i -E 's# "PATH=[^"]*craftify-som[^"]*"##; s#^Exec=env "([^"=]*)"#Exec="\1"#' "$app"
     rm -f "$dir/pactl"; rmdir "$dir" 2>/dev/null || true
     echo "Desfeito. / Undone."; exit 0
   fi
