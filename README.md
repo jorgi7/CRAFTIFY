@@ -148,6 +148,8 @@ curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-
 
 3. Open **Craftify** from your app menu and follow the video or the [written tutorial](docs/TUTORIAL-LINUX.md).
 
+> **NVIDIA:** is the window see-through or half-drawn? [Here is the fix](docs/TUTORIAL-LINUX.md#see-through-or-half-drawn-window-nvidia).
+
 **🎬 Linux video: from install to the first song** (1 minute, in Portuguese)
 
 https://github.com/user-attachments/assets/83693ec0-b90e-4854-a110-2ce37f90be61

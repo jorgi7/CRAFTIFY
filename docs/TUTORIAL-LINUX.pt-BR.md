@@ -82,6 +82,23 @@ Para fechar de vez, clique com o botão direito no Craftify no menu de programas
 - **A música ficou muda depois de um travamento com o equalizador ligado:** abra o Craftify de novo; ele devolve o som ao caminho normal.
 - **A chave não funciona:** em **Configurações** > **Tocador do Spotify**, clique em **Trocar a chave**.
 
+### Janela transparente ou pela metade (NVIDIA)
+
+Se a janela do Craftify fica transparente e só aparece o pedaço por onde o mouse passa, é um conflito com o WebKitGTK 2.54 em placas NVIDIA. Feche o Craftify de vez e abra assim:
+
+```sh
+~/.local/bin/craftify --quit
+env WEBKIT_DISABLE_DMABUF_RENDERER=0 WEBKIT_DMABUF_RENDERER_FORCE_SHM=1 ~/.local/bin/craftify
+```
+
+Se a janela ficou inteira, deixe fixo no menu de programas:
+
+```sh
+sed -i 's#^Exec="#Exec=env WEBKIT_DISABLE_DMABUF_RENDERER=0 WEBKIT_DMABUF_RENDERER_FORCE_SHM=1 "#' ~/.local/share/applications/craftify.desktop
+```
+
+Se você instalar o Craftify de novo, pode ser preciso repetir o último comando.
+
 ## O que tem dentro
 
 Tudo que tem no Windows:

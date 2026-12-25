@@ -80,6 +80,23 @@ To quit completely, right-click Craftify in the app menu and choose **Quit**, us
 - **The music went silent after a crash with the equalizer on:** open Craftify again; it puts the sound back on its normal path.
 - **The key doesn't work:** in **Settings** > **Spotify's player**, click **Change the key**.
 
+### See-through or half-drawn window (NVIDIA)
+
+If the Craftify window is see-through and only the part under the mouse shows up, it is a conflict with WebKitGTK 2.54 on NVIDIA cards. Quit Craftify completely and open it like this:
+
+```sh
+~/.local/bin/craftify --quit
+env WEBKIT_DISABLE_DMABUF_RENDERER=0 WEBKIT_DMABUF_RENDERER_FORCE_SHM=1 ~/.local/bin/craftify
+```
+
+If the window is whole now, make it permanent in your app menu:
+
+```sh
+sed -i 's#^Exec="#Exec=env WEBKIT_DISABLE_DMABUF_RENDERER=0 WEBKIT_DMABUF_RENDERER_FORCE_SHM=1 "#' ~/.local/share/applications/craftify.desktop
+```
+
+If you install Craftify again, you may need to repeat the last command.
+
 ## What's inside
 
 Everything the Windows version has:
