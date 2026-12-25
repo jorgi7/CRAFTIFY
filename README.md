@@ -149,6 +149,8 @@ curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-
 3. Open **Craftify** from your app menu and follow the video or the [written tutorial](docs/TUTORIAL-LINUX.md).
 
 > **NVIDIA:** is the window see-through or half-drawn? [Here is the fix](docs/TUTORIAL-LINUX.md#see-through-or-half-drawn-window-nvidia).
+>
+> **The equalizer changes nothing and the bars don't move?** [Fix it with one command](docs/TUTORIAL-LINUX.md#equalizer-and-bars-not-working-pipewire).
 
 **🎬 Linux video: from install to the first song** (1 minute, in Portuguese)
 

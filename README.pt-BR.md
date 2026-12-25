@@ -149,6 +149,8 @@ curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-
 3. Abra o **Craftify** pelo menu de programas e siga o vídeo ou o [tutorial escrito](docs/TUTORIAL-LINUX.pt-BR.md).
 
 > **NVIDIA:** a janela ficou transparente ou pela metade? [Veja o conserto](docs/TUTORIAL-LINUX.pt-BR.md#janela-transparente-ou-pela-metade-nvidia).
+>
+> **O equalizador não muda nada e as cavas ficam paradas?** [Conserte com um comando](docs/TUTORIAL-LINUX.pt-BR.md#equalizador-e-cavas-parados-pipewire).
 
 **🎬 Vídeo do Linux: da instalação à primeira música** (1 minuto, com som)
 

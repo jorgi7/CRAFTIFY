@@ -77,10 +77,26 @@ Para fechar de vez, clique com o botão direito no Craftify no menu de programas
 
 - **Não abre:** rode `~/.local/bin/craftify` no terminal e me mande o que aparecer. Se falar de `libwebkit2gtk-4.1`, falta o primeiro pacote.
 - **O Craftify não aparece na lista do Spotify:** confira se os dois estão na mesma rede, desligue a VPN e veja se o firewall não bloqueia a rede local.
-- **As cavas não mexem ou o equalizador não liga:** rode `pactl info`. Se der erro, falta o `libpulse`; no PipeWire, falta também o `pipewire-pulse`.
+- **As cavas não mexem ou o equalizador não liga:** rode `pactl info`. Se der erro, falta o `libpulse`; no PipeWire, falta também o `pipewire-pulse`. Se não der erro, veja [o conserto do equalizador](#equalizador-e-cavas-parados-pipewire).
 - **"Craftify couldn't open", porta 8750:** a versão antiga ainda está aberta. Feche ela e abra de novo.
 - **A música ficou muda depois de um travamento com o equalizador ligado:** abra o Craftify de novo; ele devolve o som ao caminho normal.
 - **A chave não funciona:** em **Configurações** > **Tocador do Spotify**, clique em **Trocar a chave**.
+
+### Equalizador e cavas parados (PipeWire)
+
+Se a música toca, mas o equalizador não muda nada e as cavas ficam paradas, é um defeito da versão 0.4.0: no PipeWire, ela não reconhece a própria música. Este comando conserta, sem `sudo` e sem mexer no som do sistema:
+
+```sh
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/linux/corrigir-som.sh | bash
+```
+
+Depois feche o Craftify de vez e abra pelo menu de programas:
+
+```sh
+~/.local/bin/craftify --quit
+```
+
+Para desfazer, rode o mesmo comando com `| bash -s desfazer` no final. Se você instalar o Craftify de novo, rode o conserto outra vez. O que ele faz está em [`linux/corrigir-som.sh`](../linux/corrigir-som.sh).
 
 ### Janela transparente ou pela metade (NVIDIA)
 
@@ -94,7 +110,7 @@ env WEBKIT_DISABLE_DMABUF_RENDERER=0 WEBKIT_DMABUF_RENDERER_FORCE_SHM=1 ~/.local
 Se a janela ficou inteira, deixe fixo no menu de programas:
 
 ```sh
-sed -i 's#^Exec="#Exec=env WEBKIT_DISABLE_DMABUF_RENDERER=0 WEBKIT_DMABUF_RENDERER_FORCE_SHM=1 "#' ~/.local/share/applications/craftify.desktop
+sed -i '/FORCE_SHM/!{s#^Exec="#Exec=env "#;s#^Exec=env #Exec=env WEBKIT_DISABLE_DMABUF_RENDERER=0 WEBKIT_DMABUF_RENDERER_FORCE_SHM=1 #}' ~/.local/share/applications/craftify.desktop
 ```
 
 Se você instalar o Craftify de novo, pode ser preciso repetir o último comando.
