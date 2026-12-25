@@ -81,7 +81,7 @@ Não sabe qual é o chip do seu Mac? Clique na maçã, no canto da tela, e em **
 
 **🎬 Vídeo do Windows: como entrar** (50 segundos, com som)
 
-https://github.com/user-attachments/assets/04dd3761-0586-498c-90fe-41ff104f127d
+https://github.com/user-attachments/assets/c438e876-04fb-41e8-8ce0-633f99724226
 
 O vídeo não abriu? [Baixe aqui](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/como-entrar.mp4).
 

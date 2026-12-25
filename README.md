@@ -81,7 +81,7 @@ Not sure which chip your Mac has? Click the apple in the corner of the screen, t
 
 **🎬 Windows video: how to sign in** (46 seconds, with sound)
 
-https://github.com/user-attachments/assets/9d99444d-8ae7-4f43-80f9-f18ca3734b6a
+https://github.com/user-attachments/assets/d42c975a-ec63-4d71-a8e6-bc45311ccf2b
 
 Video not opening? [Download it](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/how-to-sign-in.mp4).
 
