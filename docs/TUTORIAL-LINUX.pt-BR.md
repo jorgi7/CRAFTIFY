@@ -43,7 +43,7 @@ curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-
 ```
 
 > [!IMPORTANT]
-> **Cavas paradas ou equalizador que não muda nada?** Era um defeito da 0.4.0 com o PipeWire, consertado na **0.4.1**. A janela transparente em placas NVIDIA também. No Linux o Craftify não se atualiza sozinho: feche ele de vez com `~/.local/bin/craftify --quit` e rode o comando acima de novo. O login e os ajustes ficam.
+> **Cavas paradas ou equalizador que não muda nada?** Era um defeito da 0.4.0 com o PipeWire, consertado na **0.4.1**. A janela transparente em placas NVIDIA também. Quando o Craftify mostrar o aviso de versão nova, clique em **Atualizar agora**. Se preferir, feche ele de vez com `~/.local/bin/craftify --quit` e rode o comando acima de novo. O login e os ajustes ficam.
 
 Ele aparece no menu de programas como **Craftify**. O `sudo` é só para os pacotes, o Craftify não precisa dele.
 

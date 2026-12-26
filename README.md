@@ -150,7 +150,7 @@ curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-
 ```
 
 > [!IMPORTANT]
-> **Bars not moving, or an equalizer that changes nothing?** That was a bug in 0.4.0 with PipeWire, fixed in **0.4.1**. So was the see-through window on NVIDIA cards. On Linux Craftify doesn't update itself: quit it completely with `~/.local/bin/craftify --quit` and run the command above again. Your sign-in and settings stay.
+> **Bars not moving, or an equalizer that changes nothing?** That was a bug in 0.4.0 with PipeWire, fixed in **0.4.1**. So was the see-through window on NVIDIA cards. When Craftify shows the new version message, click **Update now**. Or quit it completely with `~/.local/bin/craftify --quit` and run the command above again. Your sign-in and settings stay.
 
 #### 3. Open it and sign in
 
@@ -177,7 +177,9 @@ The memory numbers above are for Windows.
 
 ## Updates
 
-When a new version comes out, Craftify shows a message with what changed. Click **Update now** and it downloads the new version, checks its signature and opens again by itself. Version 0.1.0 does not have this yet, so download 0.2.0 by hand once.
+When a new version comes out, Craftify shows a message with what changed. Click **Update now** and it downloads the new version, checks its signature and opens again by itself.
+
+It works on Windows, Linux and Apple chip Macs. On a Mac, the system may ask for the sound permission again after an update. Intel Macs stay on 0.3.0 and don't get the message, and anyone with 0.1.0 on Windows needs to download the new version by hand once.
 
 To look for updates, Craftify asks this GitHub page when it opens and every 6 hours.
 

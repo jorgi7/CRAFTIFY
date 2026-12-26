@@ -43,7 +43,7 @@ curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-
 ```
 
 > [!IMPORTANT]
-> **Bars not moving, or an equalizer that changes nothing?** That was a bug in 0.4.0 with PipeWire, fixed in **0.4.1**. So was the see-through window on NVIDIA cards. On Linux Craftify doesn't update itself: quit it completely with `~/.local/bin/craftify --quit` and run the command above again. Your sign-in and settings stay.
+> **Bars not moving, or an equalizer that changes nothing?** That was a bug in 0.4.0 with PipeWire, fixed in **0.4.1**. So was the see-through window on NVIDIA cards. When Craftify shows the new version message, click **Update now**. Or quit it completely with `~/.local/bin/craftify --quit` and run the command above again. Your sign-in and settings stay.
 
 It shows up in your app menu as **Craftify**. `sudo` is only for the packages, Craftify doesn't need it.
 

@@ -150,7 +150,7 @@ curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-
 ```
 
 > [!IMPORTANT]
-> **Cavas paradas ou equalizador que não muda nada?** Era um defeito da 0.4.0 com o PipeWire, consertado na **0.4.1**. A janela transparente em placas NVIDIA também. No Linux o Craftify não se atualiza sozinho: feche ele de vez com `~/.local/bin/craftify --quit` e rode o comando acima de novo. O login e os ajustes ficam.
+> **Cavas paradas ou equalizador que não muda nada?** Era um defeito da 0.4.0 com o PipeWire, consertado na **0.4.1**. A janela transparente em placas NVIDIA também. Quando o Craftify mostrar o aviso de versão nova, clique em **Atualizar agora**. Se preferir, feche ele de vez com `~/.local/bin/craftify --quit` e rode o comando acima de novo. O login e os ajustes ficam.
 
 #### 3. Abra e entre
 
@@ -177,7 +177,9 @@ Os números de memória acima são do Windows.
 
 ## Atualizações
 
-Quando sai uma versão nova, o Craftify mostra um aviso com o que mudou. Clique em **Atualizar agora**: ele baixa a versão nova, confere a assinatura e abre de novo sozinho. A versão 0.1.0 ainda não tem isso, então baixe a 0.2.0 na mão uma vez.
+Quando sai uma versão nova, o Craftify mostra um aviso com o que mudou. Clique em **Atualizar agora**: ele baixa a versão nova, confere a assinatura e abre de novo sozinho.
+
+Vale para o Windows, o Linux e o Mac com chip Apple. No Mac, o sistema pode pedir de novo a permissão de som depois de atualizar. O Mac com Intel continua na 0.3.0 e não recebe o aviso, e quem tem a 0.1.0 do Windows precisa baixar a versão nova na mão uma vez.
 
 Para procurar atualizações, o Craftify consulta esta página do GitHub ao abrir e a cada 6 horas.
 
