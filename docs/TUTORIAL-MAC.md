@@ -60,6 +60,10 @@ To quit completely, click the menu bar icon and choose **Quit**.
 - **"Craftify couldn't open", port 8750:** the old version is still open. Close it and try again.
 - **The key doesn't work:** in **Settings** > **Spotify's player**, click **Change the key**.
 
+## Uninstalling
+
+The commands to remove Craftify, keeping your sign-in and settings or not, are in [Uninstalling](../README.md#uninstalling).
+
 ## What's inside
 
 Everything the Windows version has:

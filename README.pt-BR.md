@@ -85,10 +85,6 @@ https://github.com/user-attachments/assets/c438e876-04fb-41e8-8ce0-633f99724226
 
 O vídeo não abriu? [Baixe aqui](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/como-entrar.mp4).
 
-**Como desinstalar**
-
-Baixe o [`Desinstalar-Craftify.exe`](https://github.com/jorgi7/CRAFTIFY/raw/main/windows/Desinstalar-Craftify.exe) e abra. Ele mostra o que vai sair antes de você confirmar: o programa, os atalhos e, se você quiser, o login e os ajustes. Seus mixes da mesa de DJ ficam. O Windows pode dar o mesmo aviso de editor desconhecido.
-
 ---
 
 ### macOS com chip Apple
@@ -176,22 +172,6 @@ https://github.com/user-attachments/assets/83693ec0-b90e-4854-a110-2ce37f90be61
 
 O vídeo não abriu? [Baixe aqui](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/tutorial-linux.mp4).
 
-#### Como desinstalar no Linux
-
-Para tirar o Craftify e **guardar** o login e os ajustes:
-
-```sh
-curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/linux/desinstalar.sh | bash
-```
-
-Para tirar **tudo**, com login, chave e ajustes:
-
-```sh
-curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/linux/desinstalar.sh | bash -s tudo
-```
-
-Suas músicas e seus mixes ficam. Os pacotes do primeiro passo também ficam, porque outros programas podem usar os mesmos.
-
 ---
 
 ### O que muda no Mac com chip Apple e no Linux
@@ -218,6 +198,56 @@ Para procurar atualizações, o Craftify consulta esta página do GitHub ao abri
 O [vídeo do Windows](#windows) mostra cada um destes passos.
 
 Nunca passe o seu **Client Secret** para ninguém. O CRAFTIFY não pede esse código, e a sua senha só é digitada na página do Spotify.
+
+## Como desinstalar
+
+Em todos os sistemas, suas músicas e seus mixes da mesa de DJ ficam, e você escolhe se guarda o login e os ajustes.
+
+<details>
+<summary><b>Windows</b></summary>
+
+1. Baixe o [`Desinstalar-Craftify.exe`](https://github.com/jorgi7/CRAFTIFY/raw/main/windows/Desinstalar-Craftify.exe) e abra.
+2. Confira o que vai sair, escolha se quer apagar o login e os ajustes, e clique em **Desinstalar**.
+
+O Windows pode dar o mesmo aviso de editor desconhecido da instalação.
+
+</details>
+
+<details>
+<summary><b>macOS</b> (chip Apple e Intel)</summary>
+
+Abra o **Terminal** e cole. Para **guardar** o login e os ajustes:
+
+```sh
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/mac/desinstalar.sh | bash
+```
+
+Para tirar **tudo**, com login, chave e ajustes:
+
+```sh
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/mac/desinstalar.sh | bash -s tudo
+```
+
+</details>
+
+<details>
+<summary><b>Linux</b></summary>
+
+Abra o terminal e cole. Para **guardar** o login e os ajustes:
+
+```sh
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/linux/desinstalar.sh | bash
+```
+
+Para tirar **tudo**, com login, chave e ajustes:
+
+```sh
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/linux/desinstalar.sh | bash -s tudo
+```
+
+Os pacotes do sistema ficam, porque outros programas podem usar os mesmos.
+
+</details>
 
 ## Bom saber
 
