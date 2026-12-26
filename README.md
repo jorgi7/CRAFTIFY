@@ -53,7 +53,7 @@ It also has a game mode: when a full-screen game is in front, the animations sto
 
 ## What you need
 
-- Windows 11, a Mac (Apple chip or Intel) or a 64-bit Linux PC
+- Windows 11, a Mac (Apple chip or Intel) or a 64-bit Linux PC. It should open on Windows 10 too, but nobody has tested it yet, and the equalizer and the bars may not work there
 - Spotify **Premium**
 - A free Client ID from the [Spotify developer dashboard](https://developer.spotify.com/dashboard)
 
@@ -63,7 +63,7 @@ Pick your system. Each one has its download, the steps and the video.
 
 | System | Download | Steps and video |
 | --- | --- | --- |
-| **Windows 11** | [`CRAFTIFY.zip`](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/CRAFTIFY.zip) | [See](#windows) |
+| **Windows 11** (Windows 10: not tested) | [`CRAFTIFY.zip`](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/CRAFTIFY.zip) | [See](#windows) |
 | **macOS, Apple chip** (M1 to M5) | [`Craftify-mac.zip`](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-mac.zip) | [See](#macos-with-an-apple-chip) |
 | **macOS, Intel** | [`Craftify-mac-intel.tar.gz`](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-mac-intel.tar.gz) | [See](#macos-with-intel) |
 | **Linux**, 64-bit | [`Craftify-linux.tar.gz`](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-linux.tar.gz) | [See](#linux) |
