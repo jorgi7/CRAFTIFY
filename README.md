@@ -153,18 +153,10 @@ Without `sudo`:
 curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-linux.tar.gz | tar xz -C /tmp && /tmp/craftify --install
 ```
 
-#### 3. Turn on the bars and the equalizer
-
 > [!IMPORTANT]
-> In version 0.4.0, anyone on **PipeWire** (Arch, Fedora and recent Ubuntu) needs this step. Without it the music plays, but the bars don't move and the equalizer changes nothing.
+> **Bars not moving, or an equalizer that changes nothing?** That was a bug in 0.4.0 with PipeWire, fixed in **0.4.1**. So was the see-through window on NVIDIA cards. On Linux Craftify doesn't update itself: quit it completely with `~/.local/bin/craftify --quit` and run the command above again. Your sign-in and settings stay.
 
-```sh
-curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/linux/corrigir-som.sh | bash
-```
-
-Also without `sudo`, and it doesn't touch your system's sound. If Craftify was already open, quit it completely with `~/.local/bin/craftify --quit`. If you ever install Craftify again, repeat this step.
-
-#### 4. Open it and sign in
+#### 3. Open it and sign in
 
 Open **Craftify** from your app menu and follow the video or the [written tutorial](docs/TUTORIAL-LINUX.md).
 

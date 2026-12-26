@@ -153,18 +153,10 @@ Sem `sudo`:
 curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-linux.tar.gz | tar xz -C /tmp && /tmp/craftify --install
 ```
 
-#### 3. Ligue as cavas e o equalizador
-
 > [!IMPORTANT]
-> Na versão 0.4.0, quem usa **PipeWire** (Arch, Fedora e Ubuntu novos) precisa deste passo. Sem ele, a música toca, mas as cavas ficam paradas e o equalizador não muda nada.
+> **Cavas paradas ou equalizador que não muda nada?** Era um defeito da 0.4.0 com o PipeWire, consertado na **0.4.1**. A janela transparente em placas NVIDIA também. No Linux o Craftify não se atualiza sozinho: feche ele de vez com `~/.local/bin/craftify --quit` e rode o comando acima de novo. O login e os ajustes ficam.
 
-```sh
-curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/linux/corrigir-som.sh | bash
-```
-
-Também sem `sudo`, e não mexe no som do sistema. Se o Craftify já estava aberto, feche ele de vez com `~/.local/bin/craftify --quit`. Se um dia você instalar o Craftify de novo, repita este passo.
-
-#### 4. Abra e entre
+#### 3. Abra e entre
 
 Abra o **Craftify** pelo menu de programas e siga o vídeo ou o [tutorial escrito](docs/TUTORIAL-LINUX.pt-BR.md).
 

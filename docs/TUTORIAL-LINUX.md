@@ -42,16 +42,8 @@ Without `sudo`:
 curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-linux.tar.gz | tar xz -C /tmp && /tmp/craftify --install
 ```
 
-### 3. Turn on the bars and the equalizer
-
 > [!IMPORTANT]
-> In version 0.4.0, anyone on **PipeWire** (Arch, Fedora and recent Ubuntu) needs this step. Without it the music plays, but the bars don't move and the equalizer changes nothing.
-
-```sh
-curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/linux/corrigir-som.sh | bash
-```
-
-Also without `sudo`, and it doesn't touch your system's sound. If Craftify was already open, quit it completely with `~/.local/bin/craftify --quit`. If you ever install Craftify again, repeat this step.
+> **Bars not moving, or an equalizer that changes nothing?** That was a bug in 0.4.0 with PipeWire, fixed in **0.4.1**. So was the see-through window on NVIDIA cards. On Linux Craftify doesn't update itself: quit it completely with `~/.local/bin/craftify --quit` and run the command above again. Your sign-in and settings stay.
 
 It shows up in your app menu as **Craftify**. `sudo` is only for the packages, Craftify doesn't need it.
 
@@ -70,7 +62,7 @@ If you already use Craftify on another computer, you can use the same Client ID.
 The sound comes from **Soloist**, a small player made by Spotify. Craftify shows a window for each step:
 
 1. **Download from Spotify**: about 15 MB, straight from Spotify.
-2. **Paste your key**: click **Open the page** (if it doesn't open, paste `https://developer.spotify.com/dashboard/soloist` into your browser), sign in, create the key, copy it, paste it into Craftify and click **Save**.
+2. **Paste your key**: click **Open the page** (if it doesn't open, click **Copy** next to the address and paste it into your browser), sign in, create the key, copy it, paste it into Craftify and click **Save**.
 3. **Connect once from the Spotify app**: on your phone (or in the Spotify app on this same computer), play a song, open the device list and pick **Craftify (your PC name)**. The window closes by itself when it works.
 
 Steps 2 and 3 are only for the first time. **After that you don't need the phone anymore**: search, playlists, queue, next and volume are all picked on your computer.
@@ -100,36 +92,23 @@ To quit completely, right-click Craftify in the app menu and choose **Quit**, us
 
 ### Equalizer and bars not working (PipeWire)
 
-If the music plays but the equalizer changes nothing and the bars don't move, it is a bug in version 0.4.0: on PipeWire it doesn't recognize its own music. This command fixes it, without `sudo` and without touching your system's sound:
-
-```sh
-curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/linux/corrigir-som.sh | bash
-```
-
-Then quit Craftify completely and open it from your app menu:
+Install the newest version. In 0.4.0 Craftify didn't recognize its own music on PipeWire; 0.4.1 fixed it. Quit it completely and install over it, without `sudo`:
 
 ```sh
 ~/.local/bin/craftify --quit
 ```
 
-To undo it, run the same command with `| bash -s desfazer` at the end. If you install Craftify again, run the fix again. What it does is in [`linux/corrigir-som.sh`](../linux/corrigir-som.sh).
+```sh
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/releases/latest/download/Craftify-linux.tar.gz | tar xz -C /tmp && /tmp/craftify --install
+```
+
+Then open it from your app menu. Your sign-in and settings stay.
 
 ### See-through or half-drawn window (NVIDIA)
 
-If the Craftify window is see-through and only the part under the mouse shows up, it is a conflict with WebKitGTK 2.54 on NVIDIA cards. Quit Craftify completely and open it like this:
+Same fix: install the newest version with the two commands above. In 0.4.0 the window clashed with WebKitGTK 2.54 on NVIDIA cards.
 
-```sh
-~/.local/bin/craftify --quit
-env WEBKIT_DISABLE_DMABUF_RENDERER=0 WEBKIT_DMABUF_RENDERER_FORCE_SHM=1 ~/.local/bin/craftify
-```
-
-If the window is whole now, make it permanent in your app menu:
-
-```sh
-sed -i '/FORCE_SHM/!{s#^Exec="#Exec=env "#;s#^Exec=env #Exec=env WEBKIT_DISABLE_DMABUF_RENDERER=0 WEBKIT_DMABUF_RENDERER_FORCE_SHM=1 #}' ~/.local/share/applications/craftify.desktop
-```
-
-If you install Craftify again, you may need to repeat the last command.
+If the window is still blank or half-drawn in the new version, message me with the name of your card and your system.
 
 ## Uninstalling
 
