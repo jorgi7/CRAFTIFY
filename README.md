@@ -85,10 +85,6 @@ https://github.com/user-attachments/assets/d42c975a-ec63-4d71-a8e6-bc45311ccf2b
 
 Video not opening? [Download it](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/how-to-sign-in.mp4).
 
-**Uninstalling**
-
-Download [`Desinstalar-Craftify.exe`](https://github.com/jorgi7/CRAFTIFY/raw/main/windows/Desinstalar-Craftify.exe) and open it. It shows what will go before you confirm: the program, its shortcuts and, if you want, your sign-in and settings. Your DJ mixes stay. Windows may show the same unknown publisher warning.
-
 ---
 
 ### macOS with an Apple chip
@@ -168,22 +164,6 @@ https://github.com/user-attachments/assets/83693ec0-b90e-4854-a110-2ce37f90be61
 
 Video not opening? [Download it](https://github.com/jorgi7/CRAFTIFY/releases/latest/download/tutorial-linux.mp4).
 
-#### Uninstalling on Linux
-
-To remove Craftify and **keep** your sign-in and settings:
-
-```sh
-curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/linux/desinstalar.sh | bash
-```
-
-To remove **everything**, including sign-in, key and settings:
-
-```sh
-curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/linux/desinstalar.sh | bash -s tudo
-```
-
-Your music and mixes stay. The packages from the first step stay too, because other programs may use them.
-
 ---
 
 ### What is different on Apple chip Macs and Linux
@@ -210,6 +190,56 @@ To look for updates, Craftify asks this GitHub page when it opens and every 6 ho
 The [Windows video](#windows) shows each of these steps.
 
 Never share your **Client Secret**. CRAFTIFY does not ask for it, and your password is only typed on Spotify's page.
+
+## Uninstalling
+
+On every system, your music and your DJ desk mixes stay, and you choose whether to keep your sign-in and settings.
+
+<details>
+<summary><b>Windows</b></summary>
+
+1. Download [`Desinstalar-Craftify.exe`](https://github.com/jorgi7/CRAFTIFY/raw/main/windows/Desinstalar-Craftify.exe) and open it.
+2. Check what will be removed, choose whether to delete your sign-in and settings, and click **Uninstall**.
+
+Windows may show the same unknown publisher warning as when you installed it.
+
+</details>
+
+<details>
+<summary><b>macOS</b> (Apple chip and Intel)</summary>
+
+Open **Terminal** and paste. To **keep** your sign-in and settings:
+
+```sh
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/mac/desinstalar.sh | bash
+```
+
+To remove **everything**, including sign-in, key and settings:
+
+```sh
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/mac/desinstalar.sh | bash -s tudo
+```
+
+</details>
+
+<details>
+<summary><b>Linux</b></summary>
+
+Open a terminal and paste. To **keep** your sign-in and settings:
+
+```sh
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/linux/desinstalar.sh | bash
+```
+
+To remove **everything**, including sign-in, key and settings:
+
+```sh
+curl -fsSL https://github.com/jorgi7/CRAFTIFY/raw/main/linux/desinstalar.sh | bash -s tudo
+```
+
+The system packages stay, because other programs may use them.
+
+</details>
 
 ## Good to know
 

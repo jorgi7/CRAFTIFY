@@ -62,6 +62,10 @@ Para fechar de vez, clique no ícone da barra de cima e escolha **Sair**.
 - **"Craftify couldn't open", porta 8750:** a versão antiga ainda está aberta. Feche ela e abra de novo.
 - **A chave não funciona:** em **Configurações** > **Tocador do Spotify**, clique em **Trocar a chave**.
 
+## Desinstalar
+
+Os comandos para tirar o Craftify, guardando ou não o login e os ajustes, estão em [Como desinstalar](../README.pt-BR.md#como-desinstalar).
+
 ## O que tem dentro
 
 Tudo que tem no Windows:
